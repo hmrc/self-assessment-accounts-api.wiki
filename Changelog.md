@@ -1,15 +1,9 @@
-***
-
-## Template Date
-
-**🎉Template Release** `v1.0` `Released to Production`
-
-**🎉Template Sandbox Release** `v1.0` `Testable in Sandbox`
-
-**:wrench: Template Fix** `v1.0` `Testable in Sandbox`
-
-**🎣 Template Alignment** `v1.0` `Testable in Sandbox`
-
-**📦 Template Internal Change** `v1.0` `Testable in Sandbox`
-
-**:book: Template Documentation** `v1.0` `Documentation`
+May 2021
+**🎉 Accounts API endpoints released to Sandbox** `v1.0`
+* Retrieve a Self Assessment Balance
+* List Self Assessment Transactions
+* Retrieve a Self Assessment Transaction's Detail
+* List Self Assessment Charges
+* Retrieve a Self Assessment Charge's History
+* List Self Assessment Payments
+* Retrieve a Self Assessment Payment's Allocation Details
