@@ -7,3 +7,7 @@
 * Retrieve a Self Assessment Charge's History
 * List Self Assessment Payments
 * Retrieve a Self Assessment Payment's Allocation Details
+
+# June 2021
+
+Dependencies Updated (PLAY 28, SBT 1.5.0) 🛠️
